@@ -183,25 +183,42 @@ export function ScrollHomeExperience() {
 
       <div id="walkthrough"><InteriorWalkthrough /></div>
 
-      <section data-scroll-scene data-motion-skip="true" id="expertise" id="process" className="scroll-scene h-[260svh] bg-foreground text-warm-white" data-theme-flip>
+      <section data-scroll-scene data-motion-skip="true" id="expertise" className="scroll-scene min-h-[175svh] bg-background">
         <div className="scroll-scene__pin">
-          <div className="content-shell flex h-full flex-col justify-center py-20">
-            <div className="flex items-end justify-between gap-6">
-              <div><p className="editorial-label text-gold">03 — Expertise</p><h2 className="mt-5 display-lg">WHAT WE DO.</h2></div>
-              <p className="hidden max-w-xs text-sm leading-6 text-warm-white/55 md:block">Four connected disciplines. One consistent design language.</p>
+          <div className="content-shell grid h-full items-start gap-x-10 gap-y-10 py-16 md:grid-cols-12 md:gap-x-12 md:py-20">
+            <div className="md:col-span-6">
+              <p className="editorial-label text-gold">03 / What we do</p>
+              <h2 className="mt-6 max-w-xl font-display text-5xl leading-[.98] md:text-6xl">Considered from the outset.</h2>
+              <p className="mt-6 max-w-lg text-base leading-7 text-muted-foreground md:text-lg">From a first sketch to the last detail, each part of the process stays connected to the whole.</p>
             </div>
-            <div className="relative mt-12 min-h-[390px] flex-1 border-t border-warm-white/20">
-              {services.map(([name, copy, number], index) => (
-                <article key={name} data-scene-panel className="absolute inset-0 flex flex-col justify-center border-b border-warm-white/15">
-                  <div className="flex items-start justify-between gap-5">
-                    <span className="editorial-label text-gold">{number} / 04</span>
-                    <span className="editorial-label text-warm-white/40">UnI · Design discipline</span>
-                  </div>
-                  <h3 className="mt-8 max-w-4xl font-display text-5xl leading-[.95] md:text-8xl">{name}</h3>
-                  <p className="mt-7 max-w-xl text-base leading-7 text-warm-white/60 md:text-lg">{copy}</p>
-                  <Link to="/services" className="mt-9 inline-flex w-fit items-center gap-4 editorial-label text-gold">Explore service <span>↗</span></Link>
-                </article>
-              ))}
+
+            <div className="space-y-7 md:col-span-6 md:col-start-1 md:row-start-2">
+              <article className="border-t border-border pt-5">
+                <p className="editorial-label text-gold">01</p>
+                <h3 className="mt-2 font-display text-3xl md:text-4xl">Architecture</h3>
+                <p className="mt-3 max-w-lg text-sm leading-7 text-muted-foreground md:text-base">New homes and thoughtful alterations, shaped around light, site and daily life.</p>
+              </article>
+              <article className="border-t border-border pt-5">
+                <p className="editorial-label text-gold">02</p>
+                <h3 className="mt-2 font-display text-3xl md:text-4xl">Interiors</h3>
+                <p className="mt-3 max-w-lg text-sm leading-7 text-muted-foreground md:text-base">Calm, tactile rooms with a considered relationship between material and use.</p>
+              </article>
+              <article className="border-t border-border pt-5">
+                <p className="editorial-label text-gold">03</p>
+                <h3 className="mt-2 font-display text-3xl md:text-4xl">Renovation</h3>
+                <p className="mt-3 max-w-lg text-sm leading-7 text-muted-foreground md:text-base">A careful reworking of what is already there, making space for what comes next.</p>
+              </article>
+              <article className="border-t border-border pt-5">
+                <p className="editorial-label text-gold">04</p>
+                <h3 className="mt-2 font-display text-3xl md:text-4xl">Spatial direction</h3>
+                <p className="mt-3 max-w-lg text-sm leading-7 text-muted-foreground md:text-base">Early-stage guidance for the shape, feeling and potential of a place.</p>
+              </article>
+            </div>
+
+            <div className="md:col-span-6 md:col-start-7 md:row-start-2">
+              <div className="overflow-hidden">
+                <img data-scene-image src={architectureImage} alt="Architectural study showing considered form, material and natural light" className="aspect-[4/5] max-h-[68svh] w-full object-cover" loading="lazy" />
+              </div>
             </div>
           </div>
         </div>
