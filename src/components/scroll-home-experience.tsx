@@ -183,7 +183,7 @@ export function ScrollHomeExperience() {
 
       <div id="walkthrough"><InteriorWalkthrough /></div>
 
-      <section data-scroll-scene data-motion-skip="true" id="expertise" className="scroll-scene min-h-[175svh] bg-background">
+      <section data-scroll-scene data-motion-skip="true" id="expertise" className="scroll-scene what-we-do-scene min-h-0 bg-background md:min-h-[175svh]">
         <div className="scroll-scene__pin">
           <div className="content-shell grid h-full items-start gap-x-10 gap-y-10 py-16 md:grid-cols-12 md:gap-x-12 md:py-20">
             <div className="md:col-span-6">
