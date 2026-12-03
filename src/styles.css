@@ -92,3 +92,10 @@ body { transition:background-color .7s ease,color .7s ease; }
   html.lenis,html.lenis body { height:auto; }
   .scroll-home [data-scene-panel] { opacity:1!important; visibility:visible!important; transform:none!important; }
 }
+
+
+/* The What We Do layout needs natural height on small screens so all four pillars remain visible. */
+@media (max-width: 767px) {
+  .what-we-do-scene { min-height: 0; }
+  .what-we-do-scene .scroll-scene__pin { position: relative; top: auto; height: auto; min-height: 0; overflow: visible; }
+}
